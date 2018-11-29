@@ -135,7 +135,7 @@ All themes        |[PRs][allPr]|[Issues][allIss]|                 |             
 
 # Diagram
 
-[![Deploy Diagram](https://github.com/su-narthur/ThemeDeployWorkflow/blob/master/deploy_diagram.png?raw=true)](http://shakydraw.com/)
+[![Deploy Diagram](https://github.com/SimpleUpdates/ThemeHandbook/blob/master/deploy_diagram.png?raw=true)](http://shakydraw.com/)
 
 # Steps
 
