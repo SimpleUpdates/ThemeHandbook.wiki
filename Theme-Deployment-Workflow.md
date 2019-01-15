@@ -18,6 +18,8 @@ All themes        |[PRs][allPr]|[Issues][allIss]|                 |             
 [Spruce][spr]     |[PRs][sprPr]|[Issues][sprIss]|[Branches][sprBr]|[2016](spr2016)|[production](sprProd)|[Compare][sprCom]
 [Willow][wil]     |[PRs][wilPr]|[Issues][wilIss]|[Branches][wilBr]|[2016](wil2016)|[production](wilProd)|[Compare][wilCom]
 
+![icon](ico-pr.svg)
+
 [allPr]: https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
 [allIss]: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
 
