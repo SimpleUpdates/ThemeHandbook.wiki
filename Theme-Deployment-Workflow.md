@@ -18,7 +18,7 @@ All themes        |[PRs][allPr]|[Issues][allIss]|                 |             
 [Spruce][spr]     |[PRs][sprPr]|[Issues][sprIss]|[Branches][sprBr]|[2016](spr2016)|[production](sprProd)|[Compare][sprCom]
 [Willow][wil]     |[PRs][wilPr]|[Issues][wilIss]|[Branches][wilBr]|[2016](wil2016)|[production](wilProd)|[Compare][wilCom]
 
-![pr][icopr]![issue][icois]![branch][icobr]
+![pr][icopr] ![issue][icois] ![branch][icobr]
 
 [icopr]: ico-pr.svg
 [icois]: ico-issue.svg
