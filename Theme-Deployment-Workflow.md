@@ -1,6 +1,6 @@
 # Themes
 
-Theme             | PRs, Issues, Branches       | 2016          | Production          | Compare
+Theme             | Links       | 2016          | Production          | Compare
 ------------------|------------------|---------------|---------------------|-----------------
 All themes        |[![pr][icopr]][allPr] [![issue][icois]][allIss]                  |               |                     |
 [ALPS][alp]       |[![pr][icopr]][alpPr] [![issue][icois]][alpIss] [![branch][icobr]][alpBr]|[2016](alp2016)|[production](alpProd)|[Compare][alpCom]
