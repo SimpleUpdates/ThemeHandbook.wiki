@@ -1,86 +1,26 @@
 # Themes
 
-Theme             | Links                                             | 2016             | Production       | Compare
-------------------|---------------------------------------------------|------------------|------------------|-----------------
-All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |                  |                  |
-[ALPS][alp]       |[![][ip]][alpPr] [![][ii]][alpIss] [![][ib]][alpBr]|[![][ib]][alp2016]|[![][ib]][alpProd]|[Compare][alpCom]
-[Banyan][ban]     |[![][ip]][banPr] [![][ii]][banIss] [![][ib]][banBr]|[![][ib]][ban2016]|[![][ib]][banProd]|[Compare][banCom]
-[Gumwood][gum]    |[![][ip]][gumPr] [![][ii]][gumIss] [![][ib]][gumBr]|[![][ib]][gum2016]|[![][ib]][gumProd]|[Compare][gumCom]
-[Iris][iri]       |[![][ip]][iriPr] [![][ii]][iriIss] [![][ib]][iriBr]|[![][ib]][iri2016]|[![][ib]][iriProd]|[Compare][iriCom]
-[Ivy][ivy]        |[![][ip]][ivyPr] [![][ii]][ivyIss] [![][ib]][ivyBr]|[![][ib]][ivy2016]|[![][ib]][ivyProd]|[Compare][ivyCom]
-[LUH][luh]        |[![][ip]][luhPr] [![][ii]][luhIss] [![][ib]][luhBr]|[![][ib]][luh2016]|[![][ib]][luhProd]|[Compare][luhCom]
-[MMC][mmc]        |[![][ip]][mmcPr] [![][ii]][mmcIss] [![][ib]][mmcBr]|[![][ib]][mmc2016]|[![][ib]][mmcProd]|[Compare][mmcCom]
-[Nightingale][nig]|[![][ip]][nigPr] [![][ii]][nigIss] [![][ib]][nigBr]|[![][ib]][nig2016]|                  |
-[Obsidian][obs]   |[![][ip]][obsPr] [![][ii]][obsIss] [![][ib]][obsBr]|[![][ib]][obs2016]|[![][ib]][obsProd]|[Compare][obsCom]
-[Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][org2016]|[![][ib]][orgProd]|[Compare][orgCom]
-[Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][pra2016]|[![][ib]][praProd]|[Compare][praCom]
-[Prototype][pro]  |[![][ip]][proPr] [![][ii]][proIss] [![][ib]][proBr]|[![][ib]][pro2016]|[![][ib]][proProd]|[Compare][proCom]
-[Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][spr2016]|[![][ib]][sprProd]|[Compare][sprCom]
-[Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wil2016]|[![][ib]][wilProd]|[Compare][wilCom]
+Theme             | Links                                             | 2016                                               | Production                                         | Compare
+------------------|---------------------------------------------------|----------------------------------------------------|----------------------------------------------------|-----------------
+All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |                                                    |                                                    |
+[ALPS][alp]       |[![][ip]][alpPr] [![][ii]][alpIss] [![][ib]][alpBr]|[![][ib]][alp2016]                                  |[![][ib]][alpProd]                                  |[Compare][alpCom]
+[Banyan][ban]     |[![][ip]][banPr] [![][ii]][banIss] [![][ib]][banBr]|[![][ib]][ban2016] [![][ban2016CiImg]][ban2016CiUrl]|[![][ib]][banProd] [![][banProdCiImg]][banProdCiUrl]|[Compare][banCom]
+[Gumwood][gum]    |[![][ip]][gumPr] [![][ii]][gumIss] [![][ib]][gumBr]|[![][ib]][gum2016] [![][gum2016CiImg]][gum2016CiUrl]|[![][ib]][gumProd] [![][gumProdCiImg]][gumProdCiUrl]|[Compare][gumCom]
+[Iris][iri]       |[![][ip]][iriPr] [![][ii]][iriIss] [![][ib]][iriBr]|[![][ib]][iri2016] [![][iri2016CiImg]][iri2016CiUrl]|[![][ib]][iriProd] [![][iriProdCiImg]][iriProdCiUrl]|[Compare][iriCom]
+[Ivy][ivy]        |[![][ip]][ivyPr] [![][ii]][ivyIss] [![][ib]][ivyBr]|[![][ib]][ivy2016] [![][ivy2016CiImg]][ivy2016CiUrl]|[![][ib]][ivyProd] [![][ivyProdCiImg]][ivyProdCiUrl]|[Compare][ivyCom]
+[LUH][luh]        |[![][ip]][luhPr] [![][ii]][luhIss] [![][ib]][luhBr]|[![][ib]][luh2016] [![][luh2016CiImg]][luh2016CiUrl]|[![][ib]][luhProd] [![][luhProdCiImg]][luhProdCiUrl]|[Compare][luhCom]
+[MMC][mmc]        |[![][ip]][mmcPr] [![][ii]][mmcIss] [![][ib]][mmcBr]|[![][ib]][mmc2016]                                  |[![][ib]][mmcProd]                                  |[Compare][mmcCom]
+[Nightingale][nig]|[![][ip]][nigPr] [![][ii]][nigIss] [![][ib]][nigBr]|[![][ib]][nig2016]                                  |                                                    |
+[Obsidian][obs]   |[![][ip]][obsPr] [![][ii]][obsIss] [![][ib]][obsBr]|[![][ib]][obs2016] [![][obs2016CiImg]][obs2016CiUrl]|[![][ib]][obsProd] [![][obsProdCiImg]][obsProdCiUrl]|[Compare][obsCom]
+[Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][org2016] [![][org2016CiImg]][org2016CiUrl]|[![][ib]][orgProd] [![][orgProdCiImg]][orgProdCiUrl]|[Compare][orgCom]
+[Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][pra2016] [![][pra2016CiImg]][pra2016CiUrl]|[![][ib]][praProd] [![][praProdCiImg]][praProdCiUrl]|[Compare][praCom]
+[Prototype][pro]  |[![][ip]][proPr] [![][ii]][proIss] [![][ib]][proBr]|[![][ib]][pro2016]                                  |[![][ib]][proProd]                                  |[Compare][proCom]
+[Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][spr2016] [![][spr2016CiImg]][spr2016CiUrl]|[![][ib]][sprProd] [![][sprProdCiImg]][sprProdCiUrl]|[Compare][sprCom]
+[Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wil2016] [![][wil2016CiImg]][wil2016CiUrl]|[![][ib]][wilProd] [![][wilPordCiImg]][wilPordCiUrl]|[Compare][wilCom]
 
 [ip]: ico-pr.svg
 [ii]: ico-issue.svg
 [ib]: ico-branch.svg
-
-Spruce 2016
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/2016.svg?style=svg&circle-token=8ae5af596807e00b3e7e8dbe3eb10f2d3cef3693)](https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/2016)
-
-Spruce production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/production.svg?style=svg&circle-token=8ae5af596807e00b3e7e8dbe3eb10f2d3cef3693)](https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/production)
-
-LUH 2016
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/2016.svg?style=svg&circle-token=f7ec6829ab0e11d2e7f4a3b195488de2df7cff07)](https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/2016)
-
-LUH production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/production.svg?style=svg&circle-token=f7ec6829ab0e11d2e7f4a3b195488de2df7cff07)](https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/production)
-
-Banyan 2016
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/2016.svg?style=svg&circle-token=2a588ab3b561ece6b9cdc5bfa609c48382c124c1)](https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/2016)
-
-Banyan production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/production.svg?style=svg&circle-token=2a588ab3b561ece6b9cdc5bfa609c48382c124c1)](https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/production)
-
-Iris 2016
-?
-
-Iris production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/production.svg?style=svg&circle-token=40e537bea837bb7e035879a339e84d8ec7e77c85)](https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/production)
-
-Organic 2016
-?
-
-Organic production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/production.svg?style=svg&circle-token=9bdb1980d1ed5970f652e3190935d20cc167e0c3)](https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/production)
-
-Gumwood 2016
-?
-
-Gumwood production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/production.svg?style=svg&circle-token=db9a63f9770026bd36c59715ad9991937daffc3e)](https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/production)
-
-Obsidian 2016
-?
-
-Obsidian production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/production.svg?style=svg&circle-token=368b04fe0f710658e2b63955a343b6b9bb372c94)](https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/production)
-
-Willow 2016
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/2016.svg?style=svg&circle-token=c383ce1ba2c40a10798fbdb653d65f1bb7c316a8)](https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/2016)
-
-Willow production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/production.svg?style=svg&circle-token=c383ce1ba2c40a10798fbdb653d65f1bb7c316a8)](https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/production)
-
-Prairie 2016
-?
-
-Prairie production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/production.svg?style=svg&circle-token=44591d97570487c449e6c30f79f8156fee3d6c11)](https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/production)
-
-Ivy 2016
-?
-
-Ivy production
-[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/production.svg?style=svg&circle-token=8a8cdcad32bd8d158045588d3549e53e737e9f6b)](https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/production)
 
 [allPr]: https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
 [allIss]: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
@@ -100,6 +40,10 @@ Ivy production
 [ban2016]: https://github.com/SimpleUpdates/SUThemeBanyan/tree/2016
 [banProd]: https://github.com/SimpleUpdates/SUThemeBanyan/tree/production
 [banCom]: https://github.com/SimpleUpdates/SUThemeBanyan/compare/production...2016
+[ban2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/2016.svg?style=svg&circle-token=2a588ab3b561ece6b9cdc5bfa609c48382c124c1
+[ban2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/2016
+[banProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/production.svg?style=svg&circle-token=2a588ab3b561ece6b9cdc5bfa609c48382c124c1
+[banProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/production
 
 [gum]: https://github.com/SimpleUpdates/SUThemeGumwood
 [gumPr]: https://github.com/SimpleUpdates/SUThemeGumwood/pulls
@@ -108,6 +52,10 @@ Ivy production
 [gum2016]: https://github.com/SimpleUpdates/SUThemeGumwood/tree/2016
 [gumProd]: https://github.com/SimpleUpdates/SUThemeGumwood/tree/production
 [gumCom]: https://github.com/SimpleUpdates/SUThemeGumwood/compare/production...2016
+[gum2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/2016.svg?style=svg&circle-token=db9a63f9770026bd36c59715ad9991937daffc3e
+[gum2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/2016
+[gumProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/production.svg?style=svg&circle-token=db9a63f9770026bd36c59715ad9991937daffc3e
+[gumProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/production
 
 [iri]: https://github.com/SimpleUpdates/SUThemeIris
 [iriPr]: https://github.com/SimpleUpdates/SUThemeIris/pulls
@@ -116,6 +64,10 @@ Ivy production
 [iri2016]: https://github.com/SimpleUpdates/SUThemeIris/tree/2016
 [iriProd]: https://github.com/SimpleUpdates/SUThemeIris/tree/production
 [iriCom]: https://github.com/SimpleUpdates/SUThemeIris/compare/production...2016
+[iri2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/2016.svg?style=svg&circle-token=40e537bea837bb7e035879a339e84d8ec7e77c85
+[iri2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/2016
+[iriProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/production.svg?style=svg&circle-token=40e537bea837bb7e035879a339e84d8ec7e77c85
+[iriProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/production
 
 [ivy]: https://github.com/SimpleUpdates/SUThemeIvy
 [ivyPr]: https://github.com/SimpleUpdates/SUThemeIvy/pulls
@@ -124,6 +76,10 @@ Ivy production
 [ivy2016]: https://github.com/SimpleUpdates/SUThemeIvy/tree/2016
 [ivyProd]: https://github.com/SimpleUpdates/SUThemeIvy/tree/production
 [ivyCom]: https://github.com/SimpleUpdates/SUThemeIvy/compare/production...2016
+[ivy2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/2016.svg?style=svg&circle-token=8a8cdcad32bd8d158045588d3549e53e737e9f6b
+[ivy2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/2016
+[ivyProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/production.svg?style=svg&circle-token=8a8cdcad32bd8d158045588d3549e53e737e9f6b
+[ivyProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/production
 
 [luh]: https://github.com/SimpleUpdates/SUThemeLUH
 [luhPr]: https://github.com/SimpleUpdates/SUThemeLUH/pulls
@@ -132,6 +88,10 @@ Ivy production
 [luh2016]: https://github.com/SimpleUpdates/SUThemeLUH/tree/2016
 [luhProd]: https://github.com/SimpleUpdates/SUThemeLUH/tree/production
 [luhCom]: https://github.com/SimpleUpdates/SUThemeLUH/compare/production...2016
+[luh2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/2016.svg?style=svg&circle-token=f7ec6829ab0e11d2e7f4a3b195488de2df7cff07
+[luh2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/2016
+[luhProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/production.svg?style=svg&circle-token=f7ec6829ab0e11d2e7f4a3b195488de2df7cff07
+[luhProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/production
 
 [mmc]: https://github.com/SimpleUpdates/SUThemeMMC
 [mmcPr]: https://github.com/SimpleUpdates/SUThemeMMC/pulls
@@ -156,6 +116,10 @@ Ivy production
 [obs2016]: https://github.com/SimpleUpdates/SUThemeObsidian/tree/2016
 [obsProd]: https://github.com/SimpleUpdates/SUThemeObsidian/tree/production
 [obsCom]: https://github.com/SimpleUpdates/SUThemeObsidian/compare/production...2016
+[obs2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/2016.svg?style=svg&circle-token=368b04fe0f710658e2b63955a343b6b9bb372c94
+[obs2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/2016
+[obsProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/production.svg?style=svg&circle-token=368b04fe0f710658e2b63955a343b6b9bb372c94
+[obsProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/production
 
 [org]: https://github.com/SimpleUpdates/SUThemeOrganic
 [orgPr]: https://github.com/SimpleUpdates/SUThemeOrganic/pulls
@@ -164,6 +128,10 @@ Ivy production
 [org2016]: https://github.com/SimpleUpdates/SUThemeOrganic/tree/2016
 [orgProd]: https://github.com/SimpleUpdates/SUThemeOrganic/tree/production
 [orgCom]: https://github.com/SimpleUpdates/SUThemeOrganic/compare/production...2016
+[org2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/2016.svg?style=svg&circle-token=9bdb1980d1ed5970f652e3190935d20cc167e0c3
+[org2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/2016
+[orgProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/production.svg?style=svg&circle-token=9bdb1980d1ed5970f652e3190935d20cc167e0c3
+[orgProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/production
 
 [pra]: https://github.com/SimpleUpdates/SUThemePrairie
 [praPr]: https://github.com/SimpleUpdates/SUThemePrairie/pulls
@@ -172,6 +140,10 @@ Ivy production
 [pra2016]: https://github.com/SimpleUpdates/SUThemePrairie/tree/2016
 [praProd]: https://github.com/SimpleUpdates/SUThemePrairie/tree/production
 [praCom]: https://github.com/SimpleUpdates/SUThemePrairie/compare/production...2016
+[pra2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/2016.svg?style=svg&circle-token=44591d97570487c449e6c30f79f8156fee3d6c11
+[pra2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/2016
+[praProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/production.svg?style=svg&circle-token=44591d97570487c449e6c30f79f8156fee3d6c11
+[praProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/production
 
 [pro]: https://github.com/SimpleUpdates/SUThemePrototype
 [proPr]: https://github.com/SimpleUpdates/SUThemePrototype/pulls
@@ -188,6 +160,10 @@ Ivy production
 [spr2016]: https://github.com/SimpleUpdates/SUThemeSpruce/tree/2016
 [sprProd]: https://github.com/SimpleUpdates/SUThemeSpruce/tree/production
 [sprCom]: https://github.com/SimpleUpdates/SUThemeSpruce/compare/production...2016
+[spr2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/2016.svg?style=svg&circle-token=8ae5af596807e00b3e7e8dbe3eb10f2d3cef3693
+[spr2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/201
+[sprProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/production.svg?style=svg&circle-token=8ae5af596807e00b3e7e8dbe3eb10f2d3cef3693
+[sprProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/production
 
 [wil]: https://github.com/SimpleUpdates/SUThemeWillow
 [wilPr]: https://github.com/SimpleUpdates/SUThemeWillow/pulls
@@ -196,6 +172,10 @@ Ivy production
 [wil2016]: https://github.com/SimpleUpdates/SUThemeWillow/tree/2016
 [wilProd]: https://github.com/SimpleUpdates/SUThemeWillow/tree/production
 [wilCom]: https://github.com/SimpleUpdates/SUThemeWillow/compare/production...2016
+[wil2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/2016.svg?style=svg&circle-token=c383ce1ba2c40a10798fbdb653d65f1bb7c316a8
+[wil2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/2016
+[wilPordCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/production.svg?style=svg&circle-token=c383ce1ba2c40a10798fbdb653d65f1bb7c316a8
+[wilPordCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/production
 
 # Diagram
 
