@@ -1,8 +1,8 @@
 # Themes
 
-Theme             | Links       | 2016          | Production          | Compare
-------------------|------------------|---------------|---------------------|-----------------
-All themes        |[![][ip]][allPr] [![][ii]][allIss]                  |               |                     |
+Theme             | Links                                             | 2016             | Production       | Compare
+------------------|---------------------------------------------------|------------------|------------------|-----------------
+All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |                  |                  |
 [ALPS][alp]       |[![][ip]][alpPr] [![][ii]][alpIss] [![][ib]][alpBr]|[![][ib]][alp2016]|[![][ib]][alpProd]|[Compare][alpCom]
 [Banyan][ban]     |[![][ip]][banPr] [![][ii]][banIss] [![][ib]][banBr]|[![][ib]][ban2016]|[![][ib]][banProd]|[Compare][banCom]
 [Gumwood][gum]    |[![][ip]][gumPr] [![][ii]][gumIss] [![][ib]][gumBr]|[![][ib]][gum2016]|[![][ib]][gumProd]|[Compare][gumCom]
@@ -10,7 +10,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                  |        
 [Ivy][ivy]        |[![][ip]][ivyPr] [![][ii]][ivyIss] [![][ib]][ivyBr]|[![][ib]][ivy2016]|[![][ib]][ivyProd]|[Compare][ivyCom]
 [LUH][luh]        |[![][ip]][luhPr] [![][ii]][luhIss] [![][ib]][luhBr]|[![][ib]][luh2016]|[![][ib]][luhProd]|[Compare][luhCom]
 [MMC][mmc]        |[![][ip]][mmcPr] [![][ii]][mmcIss] [![][ib]][mmcBr]|[![][ib]][mmc2016]|[![][ib]][mmcProd]|[Compare][mmcCom]
-[Nightingale][nig]|[![][ip]][nigPr] [![][ii]][nigIss] [![][ib]][nigBr]|[![][ib]][nig2016]|N/A                   |N/A
+[Nightingale][nig]|[![][ip]][nigPr] [![][ii]][nigIss] [![][ib]][nigBr]|[![][ib]][nig2016]|                  |
 [Obsidian][obs]   |[![][ip]][obsPr] [![][ii]][obsIss] [![][ib]][obsBr]|[![][ib]][obs2016]|[![][ib]][obsProd]|[Compare][obsCom]
 [Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][org2016]|[![][ib]][orgProd]|[Compare][orgCom]
 [Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][pra2016]|[![][ib]][praProd]|[Compare][praCom]
@@ -18,11 +18,12 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                  |        
 [Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][spr2016]|[![][ib]][sprProd]|[Compare][sprCom]
 [Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wil2016]|[![][ib]][wilProd]|[Compare][wilCom]
 
-![][ip] ![][ii] ![][ib]
-
 [ip]: ico-pr.svg
 [ii]: ico-issue.svg
 [ib]: ico-branch.svg
+
+Spruce 2016
+[![CircleCI](https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/2016.svg?style=svg&circle-token=8ae5af596807e00b3e7e8dbe3eb10f2d3cef3693)](https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/2016)
 
 [allPr]: https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
 [allIss]: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
