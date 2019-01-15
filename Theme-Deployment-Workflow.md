@@ -2,21 +2,21 @@
 
 Theme             | PRs        | Issues         | Branches        | 2016          | Production          | Compare
 ------------------|------------|----------------|-----------------|---------------|---------------------|-----------------
-All themes        |[PRs][allPr]|[Issues][allIss]|                 |               |                     |
-[ALPS][alp]       |[PRs][alpPr]|[Issues][alpIss]|[Branches][alpBr]|[2016](alp2016)|[production](alpProd)|[Compare][alpCom]
-[Banyan][ban]     |[PRs][banPr]|[Issues][banIss]|[Branches][banBr]|[2016](ban2016)|[production](banProd)|[Compare][banCom]
-[Gumwood][gum]    |[PRs][gumPr]|[Issues][gumIss]|[Branches][gumBr]|[2016](gum2016)|[production](gumProd)|[Compare][gumCom]
-[Iris][iri]       |[PRs][iriPr]|[Issues][iriIss]|[Branches][iriBr]|[2016](iri2016)|[production](iriProd)|[Compare][iriCom]
-[Ivy][ivy]        |[PRs][ivyPr]|[Issues][ivyIss]|[Branches][ivyBr]|[2016](ivy2016)|[production](ivyProd)|[Compare][ivyCom]
-[LUH][luh]        |[PRs][luhPr]|[Issues][luhIss]|[Branches][luhBr]|[2016](luh2016)|[production](luhProd)|[Compare][luhCom]
-[MMC][mmc]        |[PRs][mmcPr]|[Issues][mmcIss]|[Branches][mmcBr]|[2016](mmc2016)|[production](mmcProd)|[Compare][mmcCom]
-[Nightingale][nig]|[PRs][nigPr]|[Issues][nigIss]|[Branches][nigBr]|[2016](nig2016)|[production](nigProd)|N/A
-[Obsidian][obs]   |[PRs][obsPr]|[Issues][obsIss]|[Branches][obsBr]|[2016](obs2016)|[production](obsProd)|[Compare][obsCom]
-[Organic][org]    |[PRs][orgPr]|[Issues][orgIss]|[Branches][orgBr]|[2016](org2016)|[production](orgProd)|[Compare][orgCom]
-[Prairie][pra]    |[PRs][praPr]|[Issues][praIss]|[Branches][praBr]|[2016](pra2016)|[production](praProd)|[Compare][praCom]
-[Prototype][pro]  |[PRs][proPr]|[Issues][proIss]|[Branches][proBr]|[2016](pro2016)|[production](proProd)|[Compare][proCom]
-[Spruce][spr]     |[PRs][sprPr]|[Issues][sprIss]|[Branches][sprBr]|[2016](spr2016)|[production](sprProd)|[Compare][sprCom]
-[Willow][wil]     |[PRs][wilPr]|[Issues][wilIss]|[Branches][wilBr]|[2016](wil2016)|[production](wilProd)|[Compare][wilCom]
+All themes        |[![pr][icopr]][allPr]|[![issue][icois]][allIss]|                 |               |                     |
+[ALPS][alp]       |[![pr][icopr]][alpPr]|[![issue][icois]][alpIss]|[![branch][icobr]][alpBr]|[2016](alp2016)|[production](alpProd)|[Compare][alpCom]
+[Banyan][ban]     |[![pr][icopr]][banPr]|[![issue][icois]][banIss]|[![branch][icobr]][banBr]|[2016](ban2016)|[production](banProd)|[Compare][banCom]
+[Gumwood][gum]    |[![pr][icopr]][gumPr]|[![issue][icois]][gumIss]|[![branch][icobr]][gumBr]|[2016](gum2016)|[production](gumProd)|[Compare][gumCom]
+[Iris][iri]       |[![pr][icopr]][iriPr]|[![issue][icois]][iriIss]|[![branch][icobr]][iriBr]|[2016](iri2016)|[production](iriProd)|[Compare][iriCom]
+[Ivy][ivy]        |[![pr][icopr]][ivyPr]|[![issue][icois]][ivyIss]|[![branch][icobr]][ivyBr]|[2016](ivy2016)|[production](ivyProd)|[Compare][ivyCom]
+[LUH][luh]        |[![pr][icopr]][luhPr]|[![issue][icois]][luhIss]|[![branch][icobr]][luhBr]|[2016](luh2016)|[production](luhProd)|[Compare][luhCom]
+[MMC][mmc]        |[![pr][icopr]][mmcPr]|[![issue][icois]][mmcIss]|[![branch][icobr]][mmcBr]|[2016](mmc2016)|[production](mmcProd)|[Compare][mmcCom]
+[Nightingale][nig]|[![pr][icopr]][nigPr]|[![issue][icois]][nigIss]|[![branch][icobr]][nigBr]|[2016](nig2016)|[production](nigProd)|N/A
+[Obsidian][obs]   |[![pr][icopr]][obsPr]|[![issue][icois]][obsIss]|[![branch][icobr]][obsBr]|[2016](obs2016)|[production](obsProd)|[Compare][obsCom]
+[Organic][org]    |[![pr][icopr]][orgPr]|[![issue][icois]][orgIss]|[![branch][icobr]][orgBr]|[2016](org2016)|[production](orgProd)|[Compare][orgCom]
+[Prairie][pra]    |[![pr][icopr]][praPr]|[![issue][icois]][praIss]|[![branch][icobr]][praBr]|[2016](pra2016)|[production](praProd)|[Compare][praCom]
+[Prototype][pro]  |[![pr][icopr]][proPr]|[![issue][icois]][proIss]|[![branch][icobr]][proBr]|[2016](pro2016)|[production](proProd)|[Compare][proCom]
+[Spruce][spr]     |[![pr][icopr]][sprPr]|[![issue][icois]][sprIss]|[![branch][icobr]][sprBr]|[2016](spr2016)|[production](sprProd)|[Compare][sprCom]
+[Willow][wil]     |[![pr][icopr]][wilPr]|[![issue][icois]][wilIss]|[![branch][icobr]][wilBr]|[2016](wil2016)|[production](wilProd)|[Compare][wilCom]
 
 ![pr][icopr] ![issue][icois] ![branch][icobr]
 
