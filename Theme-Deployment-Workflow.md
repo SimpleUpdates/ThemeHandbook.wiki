@@ -2,27 +2,27 @@
 
 Theme             | Links       | 2016          | Production          | Compare
 ------------------|------------------|---------------|---------------------|-----------------
-All themes        |[![p][icopr]][allPr] [![i][icois]][allIss]                  |               |                     |
-[ALPS][alp]       |[![p][icopr]][alpPr] [![i][icois]][alpIss] [![b][icobr]][alpBr]|[![b][icobr]][alp2016]|[![b][icobr]][alpProd]|[Compare][alpCom]
-[Banyan][ban]     |[![p][icopr]][banPr] [![i][icois]][banIss] [![b][icobr]][banBr]|[![b][icobr]][ban2016]|[![b][icobr]][banProd]|[Compare][banCom]
-[Gumwood][gum]    |[![p][icopr]][gumPr] [![i][icois]][gumIss] [![b][icobr]][gumBr]|[![b][icobr]][gum2016]|[![b][icobr]][gumProd]|[Compare][gumCom]
-[Iris][iri]       |[![p][icopr]][iriPr] [![i][icois]][iriIss] [![b][icobr]][iriBr]|[![b][icobr]][iri2016]|[![b][icobr]][iriProd]|[Compare][iriCom]
-[Ivy][ivy]        |[![p][icopr]][ivyPr] [![i][icois]][ivyIss] [![b][icobr]][ivyBr]|[![b][icobr]][ivy2016]|[![b][icobr]][ivyProd]|[Compare][ivyCom]
-[LUH][luh]        |[![p][icopr]][luhPr] [![i][icois]][luhIss] [![b][icobr]][luhBr]|[![b][icobr]][luh2016]|[![b][icobr]][luhProd]|[Compare][luhCom]
-[MMC][mmc]        |[![p][icopr]][mmcPr] [![i][icois]][mmcIss] [![b][icobr]][mmcBr]|[![b][icobr]][mmc2016]|[![b][icobr]][mmcProd]|[Compare][mmcCom]
-[Nightingale][nig]|[![p][icopr]][nigPr] [![i][icois]][nigIss] [![b][icobr]][nigBr]|[![b][icobr]][nig2016]|[![b][icobr]][nigProd]|N/A
-[Obsidian][obs]   |[![p][icopr]][obsPr] [![i][icois]][obsIss] [![b][icobr]][obsBr]|[![b][icobr]][obs2016]|[![b][icobr]][obsProd]|[Compare][obsCom]
-[Organic][org]    |[![p][icopr]][orgPr] [![i][icois]][orgIss] [![b][icobr]][orgBr]|[![b][icobr]][org2016]|[![b][icobr]][orgProd]|[Compare][orgCom]
-[Prairie][pra]    |[![p][icopr]][praPr] [![i][icois]][praIss] [![b][icobr]][praBr]|[![b][icobr]][pra2016]|[![b][icobr]][praProd]|[Compare][praCom]
-[Prototype][pro]  |[![p][icopr]][proPr] [![i][icois]][proIss] [![b][icobr]][proBr]|[![b][icobr]][pro2016]|[![b][icobr]][proProd]|[Compare][proCom]
-[Spruce][spr]     |[![p][icopr]][sprPr] [![i][icois]][sprIss] [![b][icobr]][sprBr]|[![b][icobr]][spr2016]|[![b][icobr]][sprProd]|[Compare][sprCom]
-[Willow][wil]     |[![p][icopr]][wilPr] [![i][icois]][wilIss] [![b][icobr]][wilBr]|[![b][icobr]][wil2016]|[![b][icobr]][wilProd]|[Compare][wilCom]
+All themes        |[![][ip]][allPr] [![][ii]][allIss]                  |               |                     |
+[ALPS][alp]       |[![][ip]][alpPr] [![][ii]][alpIss] [![][ib]][alpBr]|[![][ib]][alp2016]|[![][ib]][alpProd]|[Compare][alpCom]
+[Banyan][ban]     |[![][ip]][banPr] [![][ii]][banIss] [![][ib]][banBr]|[![][ib]][ban2016]|[![][ib]][banProd]|[Compare][banCom]
+[Gumwood][gum]    |[![][ip]][gumPr] [![][ii]][gumIss] [![][ib]][gumBr]|[![][ib]][gum2016]|[![][ib]][gumProd]|[Compare][gumCom]
+[Iris][iri]       |[![][ip]][iriPr] [![][ii]][iriIss] [![][ib]][iriBr]|[![][ib]][iri2016]|[![][ib]][iriProd]|[Compare][iriCom]
+[Ivy][ivy]        |[![][ip]][ivyPr] [![][ii]][ivyIss] [![][ib]][ivyBr]|[![][ib]][ivy2016]|[![][ib]][ivyProd]|[Compare][ivyCom]
+[LUH][luh]        |[![][ip]][luhPr] [![][ii]][luhIss] [![][ib]][luhBr]|[![][ib]][luh2016]|[![][ib]][luhProd]|[Compare][luhCom]
+[MMC][mmc]        |[![][ip]][mmcPr] [![][ii]][mmcIss] [![][ib]][mmcBr]|[![][ib]][mmc2016]|[![][ib]][mmcProd]|[Compare][mmcCom]
+[Nightingale][nig]|[![][ip]][nigPr] [![][ii]][nigIss] [![][ib]][nigBr]|[![][ib]][nig2016]|N/A                   |N/A
+[Obsidian][obs]   |[![][ip]][obsPr] [![][ii]][obsIss] [![][ib]][obsBr]|[![][ib]][obs2016]|[![][ib]][obsProd]|[Compare][obsCom]
+[Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][org2016]|[![][ib]][orgProd]|[Compare][orgCom]
+[Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][pra2016]|[![][ib]][praProd]|[Compare][praCom]
+[Prototype][pro]  |[![][ip]][proPr] [![][ii]][proIss] [![][ib]][proBr]|[![][ib]][pro2016]|[![][ib]][proProd]|[Compare][proCom]
+[Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][spr2016]|[![][ib]][sprProd]|[Compare][sprCom]
+[Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wil2016]|[![][ib]][wilProd]|[Compare][wilCom]
 
-![p][icopr] ![i][icois] ![b][icobr]
+![][ip] ![][ii] ![][ib]
 
-[icopr]: ico-pr.svg
-[icois]: ico-issue.svg
-[icobr]: ico-branch.svg
+[ip]: ico-pr.svg
+[ii]: ico-issue.svg
+[ib]: ico-branch.svg
 
 [allPr]: https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
 [allIss]: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
@@ -88,7 +88,7 @@ All themes        |[![p][icopr]][allPr] [![i][icois]][allIss]                  |
 [nigIss]: https://github.com/SimpleUpdates/SUThemeNightingale/issues
 [nigBr]: https://github.com/SimpleUpdates/SUThemeNightingale/branches
 [nig2016]: https://github.com/SimpleUpdates/SUThemeNightingale/tree/2016
-[nigProd]: https://github.com/SimpleUpdates/SUThemeNightingale/tree/production
+<!-- Nightingale hasn't yet been pushed to its production branch. -->
 <!-- Nightingale doesn't have a compare link because it hasn't been released yet. -->
 
 [obs]: https://github.com/SimpleUpdates/SUThemeObsidian
