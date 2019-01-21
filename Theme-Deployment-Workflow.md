@@ -177,10 +177,6 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [wilPordCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/production.svg?style=svg&circle-token=c383ce1ba2c40a10798fbdb653d65f1bb7c316a8
 [wilPordCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/production
 
-# Diagram
-
-[![Deploy Diagram](https://github.com/SimpleUpdates/ThemeHandbook/blob/master/deploy_diagram.png?raw=true)](http://shakydraw.com/)
-
 # Steps
 
 ## Review all themes
