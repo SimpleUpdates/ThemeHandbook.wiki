@@ -1,26 +1,27 @@
 # Themes
 
-Theme             | Links                                             | 2016                                               | Production                                         | Compare
+Theme             | Links                                             | 2016                                               | Production                                         | ![][ic]
 ------------------|---------------------------------------------------|----------------------------------------------------|----------------------------------------------------|-----------------
 All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |                                                    |                                                    |
-[ALPS][alp]       |[![][ip]][alpPr] [![][ii]][alpIss] [![][ib]][alpBr]|[![][ib]][alp2016]                                  |[![][ib]][alpProd]                                  |[Compare][alpCom]
-[Banyan][ban]     |[![][ip]][banPr] [![][ii]][banIss] [![][ib]][banBr]|[![][ib]][ban2016] [![][ban2016CiImg]][ban2016CiUrl]|[![][ib]][banProd] [![][banProdCiImg]][banProdCiUrl]|[Compare][banCom]
-[Gumwood][gum]    |[![][ip]][gumPr] [![][ii]][gumIss] [![][ib]][gumBr]|[![][ib]][gum2016] [![][gum2016CiImg]][gum2016CiUrl]|[![][ib]][gumProd] [![][gumProdCiImg]][gumProdCiUrl]|[Compare][gumCom]
-[Iris][iri]       |[![][ip]][iriPr] [![][ii]][iriIss] [![][ib]][iriBr]|[![][ib]][iri2016] [![][iri2016CiImg]][iri2016CiUrl]|[![][ib]][iriProd] [![][iriProdCiImg]][iriProdCiUrl]|[Compare][iriCom]
-[Ivy][ivy]        |[![][ip]][ivyPr] [![][ii]][ivyIss] [![][ib]][ivyBr]|[![][ib]][ivy2016] [![][ivy2016CiImg]][ivy2016CiUrl]|[![][ib]][ivyProd] [![][ivyProdCiImg]][ivyProdCiUrl]|[Compare][ivyCom]
-[LUH][luh]        |[![][ip]][luhPr] [![][ii]][luhIss] [![][ib]][luhBr]|[![][ib]][luh2016] [![][luh2016CiImg]][luh2016CiUrl]|[![][ib]][luhProd] [![][luhProdCiImg]][luhProdCiUrl]|[Compare][luhCom]
-[MMC][mmc]        |[![][ip]][mmcPr] [![][ii]][mmcIss] [![][ib]][mmcBr]|[![][ib]][mmc2016]                                  |[![][ib]][mmcProd]                                  |[Compare][mmcCom]
+[ALPS][alp]       |[![][ip]][alpPr] [![][ii]][alpIss] [![][ib]][alpBr]|[![][ib]][alp2016]                                  |[![][ib]][alpProd]                                  |[![][ic]][alpCom]
+[Banyan][ban]     |[![][ip]][banPr] [![][ii]][banIss] [![][ib]][banBr]|[![][ib]][ban2016] [![][ban2016CiImg]][ban2016CiUrl]|[![][ib]][banProd] [![][banProdCiImg]][banProdCiUrl]|[![][ic]][banCom]
+[Gumwood][gum]    |[![][ip]][gumPr] [![][ii]][gumIss] [![][ib]][gumBr]|[![][ib]][gum2016] [![][gum2016CiImg]][gum2016CiUrl]|[![][ib]][gumProd] [![][gumProdCiImg]][gumProdCiUrl]|[![][ic]][gumCom]
+[Iris][iri]       |[![][ip]][iriPr] [![][ii]][iriIss] [![][ib]][iriBr]|[![][ib]][iri2016] [![][iri2016CiImg]][iri2016CiUrl]|[![][ib]][iriProd] [![][iriProdCiImg]][iriProdCiUrl]|[![][ic]][iriCom]
+[Ivy][ivy]        |[![][ip]][ivyPr] [![][ii]][ivyIss] [![][ib]][ivyBr]|[![][ib]][ivy2016] [![][ivy2016CiImg]][ivy2016CiUrl]|[![][ib]][ivyProd] [![][ivyProdCiImg]][ivyProdCiUrl]|[![][ic]][ivyCom]
+[LUH][luh]        |[![][ip]][luhPr] [![][ii]][luhIss] [![][ib]][luhBr]|[![][ib]][luh2016] [![][luh2016CiImg]][luh2016CiUrl]|[![][ib]][luhProd] [![][luhProdCiImg]][luhProdCiUrl]|[![][ic]][luhCom]
+[MMC][mmc]        |[![][ip]][mmcPr] [![][ii]][mmcIss] [![][ib]][mmcBr]|[![][ib]][mmc2016]                                  |[![][ib]][mmcProd]                                  |[![][ic]][mmcCom]
 [Nightingale][nig]|[![][ip]][nigPr] [![][ii]][nigIss] [![][ib]][nigBr]|[![][ib]][nig2016]                                  |                                                    |
-[Obsidian][obs]   |[![][ip]][obsPr] [![][ii]][obsIss] [![][ib]][obsBr]|[![][ib]][obs2016] [![][obs2016CiImg]][obs2016CiUrl]|[![][ib]][obsProd] [![][obsProdCiImg]][obsProdCiUrl]|[Compare][obsCom]
-[Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][org2016] [![][org2016CiImg]][org2016CiUrl]|[![][ib]][orgProd] [![][orgProdCiImg]][orgProdCiUrl]|[Compare][orgCom]
-[Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][pra2016] [![][pra2016CiImg]][pra2016CiUrl]|[![][ib]][praProd] [![][praProdCiImg]][praProdCiUrl]|[Compare][praCom]
-[Prototype][pro]  |[![][ip]][proPr] [![][ii]][proIss] [![][ib]][proBr]|[![][ib]][pro2016]                                  |[![][ib]][proProd]                                  |[Compare][proCom]
-[Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][spr2016] [![][spr2016CiImg]][spr2016CiUrl]|[![][ib]][sprProd] [![][sprProdCiImg]][sprProdCiUrl]|[Compare][sprCom]
-[Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wil2016] [![][wil2016CiImg]][wil2016CiUrl]|[![][ib]][wilProd] [![][wilPordCiImg]][wilPordCiUrl]|[Compare][wilCom]
+[Obsidian][obs]   |[![][ip]][obsPr] [![][ii]][obsIss] [![][ib]][obsBr]|[![][ib]][obs2016] [![][obs2016CiImg]][obs2016CiUrl]|[![][ib]][obsProd] [![][obsProdCiImg]][obsProdCiUrl]|[![][ic]][obsCom]
+[Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][org2016] [![][org2016CiImg]][org2016CiUrl]|[![][ib]][orgProd] [![][orgProdCiImg]][orgProdCiUrl]|[![][ic]][orgCom]
+[Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][pra2016] [![][pra2016CiImg]][pra2016CiUrl]|[![][ib]][praProd] [![][praProdCiImg]][praProdCiUrl]|[![][ic]][praCom]
+[Prototype][pro]  |[![][ip]][proPr] [![][ii]][proIss] [![][ib]][proBr]|[![][ib]][pro2016]                                  |[![][ib]][proProd]                                  |[![][ic]][proCom]
+[Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][spr2016] [![][spr2016CiImg]][spr2016CiUrl]|[![][ib]][sprProd] [![][sprProdCiImg]][sprProdCiUrl]|[![][ic]][sprCom]
+[Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wil2016] [![][wil2016CiImg]][wil2016CiUrl]|[![][ib]][wilProd] [![][wilPordCiImg]][wilPordCiUrl]|[![][ic]][wilCom]
 
 [ip]: ico-pr.svg
 [ii]: ico-issue.svg
 [ib]: ico-branch.svg
+[ic]: ico-compare.svg
 
 [allPr]: https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
 [allIss]: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+repo%3ASimpleUpdates%2FSUThemeALPS+repo%3ASimpleUpdates%2FSUThemeBanyan+repo%3ASimpleUpdates%2FSUThemeGumwood+repo%3ASimpleUpdates%2FSUThemeIris+repo%3ASimpleUpdates%2FSUThemeIvy+repo%3ASimpleUpdates%2FSUThemeMMC+repo%3ASimpleUpdates%2FSUThemeObsidian+repo%3ASimpleUpdates%2FSUThemeOrganic+repo%3ASimpleUpdates%2FSUThemePrairie+repo%3ASimpleUpdates%2FSUThemePrototype+repo%3ASimpleUpdates%2FSUThemeSpruce+repo%3ASimpleUpdates%2FSUThemeWillow+repo%3ASimpleUpdates%2FSUThemeNightingale+repo%3ASimpleUpdates%2FSUThemeLUH
