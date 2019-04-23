@@ -15,6 +15,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][org2016] [![][org2016CiImg]][org2016CiUrl]|[![][ib]][orgProd] [![][orgProdCiImg]][orgProdCiUrl]|[![][ic]][orgCom]
 [Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][pra2016] [![][pra2016CiImg]][pra2016CiUrl]|[![][ib]][praProd] [![][praProdCiImg]][praProdCiUrl]|[![][ic]][praCom]
 [Prototype][pro]  |[![][ip]][proPr] [![][ii]][proIss] [![][ib]][proBr]|[![][ib]][pro2016]                                  |[![][ib]][proProd]                                  |[![][ic]][proCom]
+[Rubix][rub]      |[![][ip]][rubPr] [![][ii]][rubIss] [![][ib]][rubBr]|[![][ib]][rub2016] [![][rub2016CiImg]][rub2016CiUrl]|[![][ib]][rubProd] [![][rubProdCiImg]][rubProdCiUrl]|[![][ic]][rubCom]
 [Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][spr2016] [![][spr2016CiImg]][spr2016CiUrl]|[![][ib]][sprProd] [![][sprProdCiImg]][sprProdCiUrl]|[![][ic]][sprCom]
 [Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wil2016] [![][wil2016CiImg]][wil2016CiUrl]|[![][ib]][wilProd] [![][wilPordCiImg]][wilPordCiUrl]|[![][ic]][wilCom]
 
@@ -154,6 +155,18 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [proProd]: https://github.com/SimpleUpdates/SUThemePrototype/tree/production
 [proCom]: https://github.com/SimpleUpdates/SUThemePrototype/compare/production...2016
 
+[rub]: https://github.com/SimpleUpdates/SUThemeRubix
+[rubPr]: https://github.com/SimpleUpdates/SUThemeRubix/pulls
+[rubIss]: https://github.com/SimpleUpdates/SUThemeRubix/issues
+[rubBr]: https://github.com/SimpleUpdates/SUThemeRubix/branches
+[rub2016]: https://github.com/SimpleUpdates/SUThemeRubix/tree/2016
+[rubProd]: https://github.com/SimpleUpdates/SUThemeRubix/tree/production
+[rubCom]: https://github.com/SimpleUpdates/SUThemeRubix/compare/production...2016
+[rub2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeRubix/tree/2016.svg?style=svg&circle-token=3deb018aec868dff4dd3a02bb5e3af4c5ef9bfbf
+[rub2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeRubix/tree/2016
+[rubProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeRubix/tree/production.svg?style=svg&circle-token=3deb018aec868dff4dd3a02bb5e3af4c5ef9bfbf
+[rubProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeRubix/tree/production
+
 [spr]: https://github.com/SimpleUpdates/SUThemeSpruce
 [sprPr]: https://github.com/SimpleUpdates/SUThemeSpruce/pulls
 [sprIss]: https://github.com/SimpleUpdates/SUThemeSpruce/issues
@@ -162,7 +175,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [sprProd]: https://github.com/SimpleUpdates/SUThemeSpruce/tree/production
 [sprCom]: https://github.com/SimpleUpdates/SUThemeSpruce/compare/production...2016
 [spr2016CiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/2016.svg?style=svg&circle-token=8ae5af596807e00b3e7e8dbe3eb10f2d3cef3693
-[spr2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/201
+[spr2016CiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/2016
 [sprProdCiImg]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/production.svg?style=svg&circle-token=8ae5af596807e00b3e7e8dbe3eb10f2d3cef3693
 [sprProdCiUrl]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/production
 
