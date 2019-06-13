@@ -4,22 +4,21 @@ Theme             | Links                                             | developm
 ------------------|---------------------------------------------------|-------------------------------------|-------------------------------------|-----------------
 All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |                                     |                                     |
 [ALPS][alp]       |[![][ip]][alpPr] [![][ii]][alpIss] [![][ib]][alpBr]|[![][ib]][alpDev]                    |[![][ib]][alpPro]                    |[![][ic]][alpCom]
-[Banyan][ban]     |[![][ip]][banPr] [![][ii]][banIss] [![][ib]][banBr]|[![][ib]][banDev] [![][ir]][banDevCi]|[![][ib]][banPro] [![][ir]][banMasCi]|[![][ic]][banCom]
-[Carmel][car]     |[![][ip]][carPr] [![][ii]][carIss] [![][ib]][carBr]|[![][ib]][carDev] [![][ir]][carDevCi]|[![][ib]][carPro] [![][ir]][carMasCi]|[![][ic]][carCom]
-[Gumwood][gum]    |[![][ip]][gumPr] [![][ii]][gumIss] [![][ib]][gumBr]|[![][ib]][gumDev] [![][ir]][gumDevCi]|[![][ib]][gumPro] [![][ir]][gumMasCi]|[![][ic]][gumCom]
-[Iris][iri]       |[![][ip]][iriPr] [![][ii]][iriIss] [![][ib]][iriBr]|[![][ib]][iriDev] [![][ir]][iriDevCi]|[![][ib]][iriPro] [![][ir]][iriMasCi]|[![][ic]][iriCom]
-[Ivy][ivy]        |[![][ip]][ivyPr] [![][ii]][ivyIss] [![][ib]][ivyBr]|[![][ib]][ivyDev] [![][ir]][ivyDevCi]|[![][ib]][ivyPro] [![][ir]][ivyMasCi]|[![][ic]][ivyCom]
-[LUH][luh]        |[![][ip]][luhPr] [![][ii]][luhIss] [![][ib]][luhBr]|[![][ib]][luhDev] [![][ir]][luhDevCi]|[![][ib]][luhPro] [![][ir]][luhMasCi]|[![][ic]][luhCom]
-[MMC][mmc]        |[![][ip]][mmcPr] [![][ii]][mmcIss] [![][ib]][mmcBr]|[![][ib]][mmcDev]                    |[![][ib]][mmcPro]                    |[![][ic]][mmcCom]
+[Banyan][ban]     |[![][ip]][banPr] [![][ii]][banIss] [![][ib]][banBr]|[![][ib]][banDev] [![][ir]][banDevCi]|[![][ib]][banPro] [![][ir]][banProCi]|[![][ic]][banCom]
+[Carmel][car]     |[![][ip]][carPr] [![][ii]][carIss] [![][ib]][carBr]|[![][ib]][carDev] [![][ir]][carDevCi]|[![][ib]][carPro] [![][ir]][carProCi]|[![][ic]][carCom]
+[Gumwood][gum]    |[![][ip]][gumPr] [![][ii]][gumIss] [![][ib]][gumBr]|[![][ib]][gumDev] [![][ir]][gumDevCi]|[![][ib]][gumPro] [![][ir]][gumProCi]|[![][ic]][gumCom]
+[Iris][iri]       |[![][ip]][iriPr] [![][ii]][iriIss] [![][ib]][iriBr]|[![][ib]][iriDev] [![][ir]][iriDevCi]|[![][ib]][iriPro] [![][ir]][iriProCi]|[![][ic]][iriCom]
+[Ivy][ivy]        |[![][ip]][ivyPr] [![][ii]][ivyIss] [![][ib]][ivyBr]|[![][ib]][ivyDev] [![][ir]][ivyDevCi]|[![][ib]][ivyPro] [![][ir]][ivyProCi]|[![][ic]][ivyCom]
+[LUH][luh]        |[![][ip]][luhPr] [![][ii]][luhIss] [![][ib]][luhBr]|[![][ib]][luhDev] [![][ir]][luhDevCi]|[![][ib]][luhPro] [![][ir]][luhProCi]|[![][ic]][luhCom]
 [Nightingale][nig]|[![][ip]][nigPr] [![][ii]][nigIss] [![][ib]][nigBr]|[![][ib]][nigDev]                    |                                     |
-[Oak][oak]        |[![][ip]][oakPr] [![][ii]][oakIss] [![][ib]][oakBr]|[![][ib]][oakDev] [![][ir]][oakDevCi]|[![][ib]][oakPro] [![][ir]][oakMasCi]|[![][ic]][oakCom]
-[Obsidian][obs]   |[![][ip]][obsPr] [![][ii]][obsIss] [![][ib]][obsBr]|[![][ib]][obsDev] [![][ir]][obsDevCi]|[![][ib]][obsPro] [![][ir]][obsMasCi]|[![][ic]][obsCom]
-[Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][orgDev] [![][ir]][orgDevCi]|[![][ib]][orgPro] [![][ir]][orgMasCi]|[![][ic]][orgCom]
-[Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][praDev] [![][ir]][praDevCi]|[![][ib]][praPro] [![][ir]][praMasCi]|[![][ic]][praCom]
+[Oak][oak]        |[![][ip]][oakPr] [![][ii]][oakIss] [![][ib]][oakBr]|[![][ib]][oakDev] [![][ir]][oakDevCi]|[![][ib]][oakPro] [![][ir]][oakProCi]|[![][ic]][oakCom]
+[Obsidian][obs]   |[![][ip]][obsPr] [![][ii]][obsIss] [![][ib]][obsBr]|[![][ib]][obsDev] [![][ir]][obsDevCi]|[![][ib]][obsPro] [![][ir]][obsProCi]|[![][ic]][obsCom]
+[Organic][org]    |[![][ip]][orgPr] [![][ii]][orgIss] [![][ib]][orgBr]|[![][ib]][orgDev] [![][ir]][orgDevCi]|[![][ib]][orgPro] [![][ir]][orgProCi]|[![][ic]][orgCom]
+[Prairie][pra]    |[![][ip]][praPr] [![][ii]][praIss] [![][ib]][praBr]|[![][ib]][praDev] [![][ir]][praDevCi]|[![][ib]][praPro] [![][ir]][praProCi]|[![][ic]][praCom]
 [Prototype][pro]  |[![][ip]][proPr] [![][ii]][proIss] [![][ib]][proBr]|[![][ib]][proDev]                    |[![][ib]][proPro]                    |[![][ic]][proCom]
-[Rubix][rub]      |[![][ip]][rubPr] [![][ii]][rubIss] [![][ib]][rubBr]|[![][ib]][rubDev] [![][ir]][rubDevCi]|[![][ib]][rubPro] [![][ir]][rubMasCi]|[![][ic]][rubCom]
-[Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][sprDev] [![][ir]][sprDevCi]|[![][ib]][sprPro] [![][ir]][sprMasCi]|[![][ic]][sprCom]
-[Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wilDev] [![][ir]][wilDevCi]|[![][ib]][wilPro] [![][ir]][wilMasCi]|[![][ic]][wilCom]
+[Rubix][rub]      |[![][ip]][rubPr] [![][ii]][rubIss] [![][ib]][rubBr]|[![][ib]][rubDev] [![][ir]][rubDevCi]|[![][ib]][rubPro] [![][ir]][rubProCi]|[![][ic]][rubCom]
+[Spruce][spr]     |[![][ip]][sprPr] [![][ii]][sprIss] [![][ib]][sprBr]|[![][ib]][sprDev] [![][ir]][sprDevCi]|[![][ib]][sprPro] [![][ir]][sprProCi]|[![][ic]][sprCom]
+[Willow][wil]     |[![][ip]][wilPr] [![][ii]][wilIss] [![][ib]][wilBr]|[![][ib]][wilDev] [![][ir]][wilDevCi]|[![][ib]][wilPro] [![][ir]][wilProCi]|[![][ic]][wilCom]
 
 [ip]: ico-pr.svg
 [ii]: ico-issue.svg
@@ -46,7 +45,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [banPro]: https://github.com/SimpleUpdates/SUThemeBanyan/tree/production
 [banCom]: https://github.com/SimpleUpdates/SUThemeBanyan/compare/production...development
 [banDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/development
-[banMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/production
+[banProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeBanyan/tree/production
 
 [car]: https://github.com/SimpleUpdates/SUThemeCarmel
 [carPr]: https://github.com/SimpleUpdates/SUThemeCarmel/pulls
@@ -56,7 +55,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [carPro]: https://github.com/SimpleUpdates/SUThemeCarmel/tree/production
 [carCom]: https://github.com/SimpleUpdates/SUThemeCarmel/compare/production...development
 [carDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeCarmel/tree/development
-[carMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeCarmel/tree/production
+[carProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeCarmel/tree/production
 
 [gum]: https://github.com/SimpleUpdates/SUThemeGumwood
 [gumPr]: https://github.com/SimpleUpdates/SUThemeGumwood/pulls
@@ -66,7 +65,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [gumPro]: https://github.com/SimpleUpdates/SUThemeGumwood/tree/production
 [gumCom]: https://github.com/SimpleUpdates/SUThemeGumwood/compare/production...development
 [gumDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/development
-[gumMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/production
+[gumProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeGumwood/tree/production
 
 [iri]: https://github.com/SimpleUpdates/SUThemeIris
 [iriPr]: https://github.com/SimpleUpdates/SUThemeIris/pulls
@@ -76,7 +75,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [iriPro]: https://github.com/SimpleUpdates/SUThemeIris/tree/production
 [iriCom]: https://github.com/SimpleUpdates/SUThemeIris/compare/production...development
 [iriDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/development
-[iriMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/production
+[iriProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeIris/tree/production
 
 [ivy]: https://github.com/SimpleUpdates/SUThemeIvy
 [ivyPr]: https://github.com/SimpleUpdates/SUThemeIvy/pulls
@@ -86,7 +85,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [ivyPro]: https://github.com/SimpleUpdates/SUThemeIvy/tree/production
 [ivyCom]: https://github.com/SimpleUpdates/SUThemeIvy/compare/production...development
 [ivyDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/development
-[ivyMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/production
+[ivyProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeIvy/tree/production
 
 [luh]: https://github.com/SimpleUpdates/SUThemeLUH
 [luhPr]: https://github.com/SimpleUpdates/SUThemeLUH/pulls
@@ -96,15 +95,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [luhPro]: https://github.com/SimpleUpdates/SUThemeLUH/tree/production
 [luhCom]: https://github.com/SimpleUpdates/SUThemeLUH/compare/production...development
 [luhDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/development
-[luhMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/production
-
-[mmc]: https://github.com/SimpleUpdates/SUThemeMMC
-[mmcPr]: https://github.com/SimpleUpdates/SUThemeMMC/pulls
-[mmcIss]: https://github.com/SimpleUpdates/SUThemeMMC/issues
-[mmcBr]: https://github.com/SimpleUpdates/SUThemeMMC/branches
-[mmcDev]: https://github.com/SimpleUpdates/SUThemeMMC/tree/development
-[mmcPro]: https://github.com/SimpleUpdates/SUThemeMMC/tree/production
-[mmcCom]: https://github.com/SimpleUpdates/SUThemeMMC/compare/production...development
+[luhProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeLUH/tree/production
 
 [nig]: https://github.com/SimpleUpdates/SUThemeNightingale
 [nigPr]: https://github.com/SimpleUpdates/SUThemeNightingale/pulls
@@ -122,7 +113,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [oakPro]: https://github.com/SimpleUpdates/SUThemeOak/tree/production
 [oakCom]: https://github.com/SimpleUpdates/SUThemeOak/compare/production...development
 [oakDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeOak/tree/development
-[oakMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeOak/tree/production
+[oakProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeOak/tree/production
 
 [obs]: https://github.com/SimpleUpdates/SUThemeObsidian
 [obsPr]: https://github.com/SimpleUpdates/SUThemeObsidian/pulls
@@ -132,7 +123,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [obsPro]: https://github.com/SimpleUpdates/SUThemeObsidian/tree/production
 [obsCom]: https://github.com/SimpleUpdates/SUThemeObsidian/compare/production...development
 [obsDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/development
-[obsMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/production
+[obsProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeObsidian/tree/production
 
 [org]: https://github.com/SimpleUpdates/SUThemeOrganic
 [orgPr]: https://github.com/SimpleUpdates/SUThemeOrganic/pulls
@@ -142,7 +133,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [orgPro]: https://github.com/SimpleUpdates/SUThemeOrganic/tree/production
 [orgCom]: https://github.com/SimpleUpdates/SUThemeOrganic/compare/production...development
 [orgDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/development
-[orgMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/production
+[orgProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeOrganic/tree/production
 
 [pra]: https://github.com/SimpleUpdates/SUThemePrairie
 [praPr]: https://github.com/SimpleUpdates/SUThemePrairie/pulls
@@ -152,7 +143,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [praPro]: https://github.com/SimpleUpdates/SUThemePrairie/tree/production
 [praCom]: https://github.com/SimpleUpdates/SUThemePrairie/compare/production...development
 [praDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/development
-[praMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/production
+[praProCi]: https://circleci.com/gh/SimpleUpdates/SUThemePrairie/tree/production
 
 [pro]: https://github.com/SimpleUpdates/SUThemePrototype
 [proPr]: https://github.com/SimpleUpdates/SUThemePrototype/pulls
@@ -170,7 +161,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [rubPro]: https://github.com/SimpleUpdates/SUThemeRubix/tree/production
 [rubCom]: https://github.com/SimpleUpdates/SUThemeRubix/compare/production...development
 [rubDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeRubix/tree/development
-[rubMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeRubix/tree/production
+[rubProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeRubix/tree/production
 
 [spr]: https://github.com/SimpleUpdates/SUThemeSpruce
 [sprPr]: https://github.com/SimpleUpdates/SUThemeSpruce/pulls
@@ -180,7 +171,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [sprPro]: https://github.com/SimpleUpdates/SUThemeSpruce/tree/production
 [sprCom]: https://github.com/SimpleUpdates/SUThemeSpruce/compare/production...development
 [sprDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/development
-[sprMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/production
+[sprProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeSpruce/tree/production
 
 [wil]: https://github.com/SimpleUpdates/SUThemeWillow
 [wilPr]: https://github.com/SimpleUpdates/SUThemeWillow/pulls
@@ -190,7 +181,7 @@ All themes        |[![][ip]][allPr] [![][ii]][allIss]                 |         
 [wilPro]: https://github.com/SimpleUpdates/SUThemeWillow/tree/production
 [wilCom]: https://github.com/SimpleUpdates/SUThemeWillow/compare/production...development
 [wilDevCi]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/development
-[wilMasCi]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/production
+[wilProCi]: https://circleci.com/gh/SimpleUpdates/SUThemeWillow/tree/production
 
 # Steps
 
